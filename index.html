@@ -1032,15 +1032,13 @@ function buildLogo(el, tagText, baseDelay){
       sp.textContent=c;
       sp.dataset.c=c;
       sp.style.animationDelay=(baseDelay+idx*0.055)+'s';
-      /* random launch point per letter */
-      const ang=Math.random()*Math.PI*2;
-      const dist=90+Math.random()*170;
-      sp.style.setProperty('--dx',(Math.cos(ang)*dist).toFixed(0)+'px');
-      sp.style.setProperty('--dy',(Math.sin(ang)*dist*0.7).toFixed(0)+'px');
-      sp.style.setProperty('--dz',(-90-Math.random()*140).toFixed(0)+'px');
-      sp.style.setProperty('--rz',((Math.random()-.5)*34).toFixed(0)+'deg');
-      sp.style.setProperty('--sc',(0.62+Math.random()*0.3).toFixed(2));
-      sp.style.setProperty('--bl',(3+Math.random()*4).toFixed(1)+'px');
+      /* clean rise reveal per letter */
+      sp.style.setProperty('--dx',((Math.random()-.5)*10).toFixed(0)+'px');
+      sp.style.setProperty('--dy',(46+Math.random()*60).toFixed(0)+'px');
+      sp.style.setProperty('--dz','0px');
+      sp.style.setProperty('--rz','0deg');
+      sp.style.setProperty('--sc','1');
+      sp.style.setProperty('--bl','0px');
       idx++;
       row.appendChild(sp);
     });
