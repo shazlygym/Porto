@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ahmed-atef-portfolio
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
