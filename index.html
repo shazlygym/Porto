@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="en" translate="no" class="notranslate">
 <head>
-<!--
-  Portfolio template — original design & build by Abdallah Mahmoud
-  Mechatronics Engineer — https://abdallah278.github.io
-  Free to use and modify. A credit link back is appreciated but not required.
--->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google" content="notranslate">
-<title>Ahmed Atef — Portfolio</title>
+<meta name="description" content="Ahmed Atef — E-Commerce Operations Specialist managing product listings, inventory, and Shopify stores across WooCommerce, Shopify, Amazon, and Noon.">
+<meta property="og:title" content="Ahmed Atef — E-Commerce Operations Specialist">
+<meta property="og:description" content="Product listings, inventory, and Shopify stores across WooCommerce, Shopify, Amazon, and Noon.">
+<meta property="og:type" content="website">
+<title>Ahmed Atef — E-Commerce Operations Specialist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -376,6 +375,18 @@ section{position:relative;z-index:2;padding:150px 48px;background:var(--void)}
 .cv-btn b{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.26em;text-transform:uppercase;font-weight:700}
 .cv-btn i{font-style:normal;font-size:15px}
 
+/* ═══ CV TIMELINE — experience / education / courses ═══ */
+.cv-timeline{display:grid;gap:0;margin-top:54px}
+.cv-row{display:grid;grid-template-columns:1fr 1.7fr;gap:34px;padding:28px 0;border-top:1px solid var(--line)}
+.cv-row:first-child{border-top:1px solid var(--line)}
+.cv-when{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.22em;color:var(--lime);text-transform:uppercase;padding-top:4px}
+.cv-row h4{font-family:var(--display);font-weight:700;font-size:clamp(20px,2.4vw,26px);margin:0 0 4px;text-transform:uppercase;letter-spacing:-.01em}
+.cv-row h4 small{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:10px;letter-spacing:.18em;color:var(--ash);text-transform:uppercase;display:block;margin-top:7px}
+.cv-row ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.cv-row li{font-size:14px;line-height:1.7;color:var(--ash);font-weight:300;padding-left:18px;position:relative}
+.cv-row li::before{content:'';position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--lime)}
+.cv-row .sub{font-size:14px;line-height:1.8;color:var(--ash);font-weight:300;max-width:56ch}
+
 /* ═══ CONTACT ═══ */
 .contact{text-align:center;overflow:hidden;background:var(--coal)}
 .contact .sec-head{justify-content:center}
@@ -625,15 +636,11 @@ h1.logo{font-size:clamp(44px,10.5vw,152px)}
 
 
 @media(max-width:900px){
+  .cv-row{grid-template-columns:1fr;gap:10px;padding:22px 0}
   }
 
 footer{position:relative;z-index:2;background:var(--void);color:var(--ash);padding:32px 48px;
   border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.tpl-credit{
-  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--ash);text-decoration:none;opacity:.72;transition:opacity .3s,color .3s;
-}
-.tpl-credit:hover{opacity:1;color:var(--lime)}
 
 @media(max-width:900px){
   .intro-count{left:20px;bottom:34px}
@@ -819,13 +826,13 @@ footer{position:relative;z-index:2;background:var(--void);color:var(--ash);paddi
         <div class="prose">
           <p>I'm <strong>Ahmed Atef</strong>, an E-Commerce Operations Specialist based in Beni Suef, Egypt. I manage product listings and store operations across WooCommerce, Shopify, Amazon, and Noon — from a single product page to a fully running store.</p>
           <p>Day to day, I add and optimize listings, watch inventory, and keep orders and returns flowing. I also design and customize Shopify stores for clients. <strong>Shopify</strong> is where I build; <strong>operations</strong> is where I run.</p>
-          <p>Since joining Egyptian Cotton Hub I've handled dozens of product launches across four platforms. I work in Arabic, English, and French — so the client, the market, and the platform all make sense. <strong>Arabic · English · French</strong>.</p>
+          <p>Since joining Egyptian Cotton Hub I've handled dozens of product launches across four platforms. I work in Arabic, English, and French — so the client, the market, and the platform all make sense. A background in Languages &amp; Translation means I'm comfortable communicating across markets. <strong>Arabic · English · French</strong>.</p>
         </div>
         <dl class="facts">
           <div class="fact"><dt>Based</dt><dd>Beni Suef, Egypt</dd></div>
           <div class="fact"><dt>Field</dt><dd>E-Commerce Operations</dd></div>
-          <div class="fact"><dt>Platforms</dt><dd>WooCommerce · Shopify · Amazon</dd></div>
-          <div class="fact"><dt>Spoken</dt><dd>Arabic · English · French</dd></div>
+          <div class="fact"><dt>Platforms</dt><dd>WooCommerce · Shopify · Amazon · Noon</dd></div>
+          <div class="fact"><dt>Spoken</dt><dd>Arabic (Native) · English · French</dd></div>
         </dl>
       </div>
     </div>
@@ -938,6 +945,40 @@ footer{position:relative;z-index:2;background:var(--void);color:var(--ash);paddi
         <p>A print-ready CV with everything on this site condensed — background, focus areas, tools, and contact details. PDF, A4, one page.</p></div>
       <a class="cv-btn magnetic" data-cursor="Download" href="CV.pdf" download><b>Download CV</b><i>↓</i></a>
     </div>
+
+    <div class="cv-timeline">
+      <div class="cv-row reveal">
+        <div class="cv-when">2025 — Present</div>
+        <div>
+          <h4>E-Commerce Operations Specialist <small>Egyptian Cotton Hub (ECH) · Cairo, Egypt</small></h4>
+          <ul>
+            <li>Managed end-to-end product listings on WooCommerce — adding, editing, and updating product details, quantities, and pricing.</li>
+            <li>Developed and customized Shopify stores for clients — product uploads, store design, and performance optimization.</li>
+            <li>Managed product listings on Amazon Seller Central — adding and updating products on the platform.</li>
+            <li>Managed product listings on Noon Seller Center — adding and updating products on the platform.</li>
+            <li>Streamlined order fulfillment, delivery coordination, and returns — improving overall operational efficiency.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-row reveal">
+        <div class="cv-when">Education</div>
+        <div>
+          <h4>Faculty of Languages &amp; Translation <small>Department of French Islamic Studies · Al-Azhar University</small></h4>
+          <p class="sub">Multilingual academic background that supports clear communication with international clients and global markets.</p>
+        </div>
+      </div>
+
+      <div class="cv-row reveal">
+        <div class="cv-when">Courses &amp; Training</div>
+        <div>
+          <h4>Shopify Store Development <small>Shopify Academy</small></h4>
+          <p class="sub">Store setup, product management, payment integration &amp; analytics.</p>
+          <h4 style="margin-top:22px">Media Buying Fundamentals <small>Online Training</small></h4>
+          <p class="sub">Ad placement, budget optimization, audience targeting &amp; campaign management.</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -967,7 +1008,6 @@ footer{position:relative;z-index:2;background:var(--void);color:var(--ash);paddi
 
 <footer>
   <span class="tracked">Ahmed Atef — 2026</span>
-  <a class="tpl-credit" href="https://abdallah278.github.io" target="_blank" rel="noopener">Template by Abdallah Mahmoud</a>
   <span class="tracked">Beni Suef, Egypt</span>
 </footer>
 </div>
@@ -1455,7 +1495,8 @@ onScroll();
     ['Product Listing',1],['Inventory Management',0],['Order & Returns',1],['Customer Service',0],
     ['Website Development',1],['Liquid',0],['HTML & CSS',0],['Content Editing',1],
     ['Media Buying',0],['SEO Fundamentals',1],['Analytics',0],['Microsoft Excel',0],
-    ['E-Commerce',1],['Multi-channel',1],['Payment Integration',0],['Store Setup',1]
+    ['E-Commerce',1],['Multi-channel',1],['Payment Integration',0],['Store Setup',1],
+    ['Social Media Page Management',0]
   ];
 
   let pills=[];
