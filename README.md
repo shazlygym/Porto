@@ -1,52 +1,57 @@
-# أحمد عاطف | مصمم ومطور متاجر Shopify
+# Ahmed Atef | Shopify Designer & Developer
 
-صفحة بورتفوليو احترافية بصفحة واحدة (Single Page) — HTML/CSS/JS خالص في ملف واحد.
+Single-file animated portfolio built on the open-source template by **Abdallah Mahmoud** ([abdallah278.github.io](https://abdallah278.github.io)) — customized with Ahmed Atef's identity, stores, and a burgundy signature (`#B23A4E`).
 
-## المميزات
+## Features
 
-- تصميم داكن بهوية نبيتية مستوحاة من Shopify
-- Canvas تفاعلي في الـ Hero يستجيب لحركة الماوس
-- حركة كشف كلمة بكلمة للعنوان + أزرار Magnetic
-- شريط Marquee متحرك للتقنيات
-- عدادات إحصائيات متحركة مع IntersectionObserver
-- معرض أعمال بمحاكاة متصفح + فلترة تفاعلية + صور حية للمتاجر
-- Timeline عمودي لطريقة العمل يتوهج أثناء السكرول
-- Custom Cursor، Loader، Scroll Progress، Scroll Reveal
-- RTL كامل بخط Tajawal + Space Grotesk
-- يدعم `prefers-reduced-motion` بالكامل
-- Responsive بالكامل (قائمة جانبية على الموبايل)
+- Cinematic intro sequence (name lock-in, shockwaves, curtain reveal)
+- Magnetic hero name — letters follow the cursor
+- Photo-framing tuner (separate crop values for desktop & mobile, press `F` to open)
+- Scroll-lit manifesto + animated stat counters
+- Physics-based skill cloud (push pills around with the cursor)
+- Horizontal-scroll Focus section + Selected Work showcase with live store screenshots
+- Custom cursor, scroll progress, marquee, ghost text, tilt cards
+- Honours `prefers-reduced-motion`
+- Fully responsive
 
-## التشغيل محليًا
+## Assets you need (put next to `index.html`)
 
-المشروع موقع ثابت — يكفي تشغيل أي خادم ثابت:
+| File | Purpose |
+|---|---|
+| `photo.jpg` | Hero shatter background + profile portrait |
+| `CV.pdf` | Download buttons in the CV and Contact sections |
+
+If a file is missing that section degrades gracefully — the site doesn't break.
+
+## Run locally
+
+Static site — any static server works:
 
 ```bash
-# بايثون
 python3 -m http.server 8000
-
-# أو Node.js
-npx serve .
 ```
 
-ثم افتح: `http://localhost:8000`
+Then open `http://localhost:8000`. Don't open the file via double-click; some browsers block local canvas/image access.
 
-## النشر على Render
+## Deploy on Render
 
-1. ارفع هذا المستودع إلى GitHub.
-2. في [Render](https://render.com): **New → Static Site** واربط المستودع.
-3. أو استخدم Blueprint (تلقائيًا عبر `render.yaml`): **New → Blueprint** واختر المستودع.
-4. Render سيكتشف `render.yaml` أو ينشر الملفات مباشرة — لا يحتاج Build Command.
+1. Push this repo to GitHub.
+2. In [Render](https://render.com): **New → Static Site** and link the repo (Publish Directory: `.`).
+3. Or use the Blueprint in `render.yaml`: **New → Blueprint** and pick the repo.
+4. No build command needed — it's plain static files.
 
-## هيكل المشروع
+## Project structure
 
 ```
-index.html      — الصفحة كاملة (HTML + CSS + JS مدمجين)
-render.yaml     — Blueprint جاهز للنشر على Render
+index.html      — full page (HTML + CSS + JS in one file)
+render.yaml     — Render Blueprint (static, publish dir = .)
 ```
 
-## البيانات الشخصية
+## Customize
 
-عدّل في `index.html`:
-- **الألوان**: متغيرات `:root` أعلى الـ CSS.
-- **المشاريع**: مصفوفة `works` في الـ JS (روابط المتاجر وصورها).
-- **التواصل**: رقم الواتساب والبريد في قسم Contact وقائمة الجوال.
+All content lives in `index.html`:
+- **Name**: `data-l1="Ahmed"` / `data-l2="Atef"` (intro + hero)
+- **Colors**: CSS variables in `:root` (accent is `--lime`, set to `#B23A4E`)
+- **Stores**: the Selected Work section (screenshots via `image.thum.io`)
+- **Contact**: WhatsApp + Email + CV links in the Contact section
+- **Skills**: stack tiles + the 20-label pill cloud (`LABELS` array in the JS)
