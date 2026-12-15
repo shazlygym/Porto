@@ -1,57 +1,33 @@
-# Ahmed Atef | Shopify Designer & Developer
+# Ahmed Atef | E-Commerce Specialist
 
-Single-file animated portfolio built on the open-source template by **Abdallah Mahmoud** ([abdallah278.github.io](https://abdallah278.github.io)) — customized with Ahmed Atef's identity, stores, and a burgundy signature (`#B23A4E`).
+Static portfolio for Ahmed Atef in Cairo. Run from this directory with
+`python3 -m http.server 3000` and open http://localhost:3000/. Render serves
+the repository root with no build step.
 
-## Features
+## Editing the site
 
-- Cinematic intro sequence (name lock-in, shockwaves, curtain reveal)
-- Magnetic hero name — letters follow the cursor
-- Photo-framing tuner (separate crop values for desktop & mobile, press `F` to open)
-- Scroll-lit manifesto + animated stat counters
-- Physics-based skill cloud (push pills around with the cursor)
-- Horizontal-scroll Focus section + Selected Work showcase with live store screenshots
-- Custom cursor, scroll progress, marquee, ghost text, tilt cards
-- Honours `prefers-reduced-motion`
-- Fully responsive
+- Edit the content and project links in `index.html`. The Alignd store
+  (https://wearalignd.com/) showed a Shopify “Store unavailable” page during
+  development, so its credit is displayed without a live link.
+- Replace `CV.pdf` to update both download buttons.
+- Layout, typography and motion styles live in `style.css`. The navigation,
+  Cairo clock, motion preferences and WebGL availability check live in `main.js`.
+- `bag.js` builds the shopping bag, hardware, initials, tag and stars from
+  geometry. Drag horizontally or use the arrow keys when focused. Home resets
+  the angle. The renderer sleeps offscreen. Motion starts paused for visitors
+  with reduced motion enabled. Without WebGL 2, `assets/bag.webp` displays
+  the same design as a static image.
 
-## Assets you need (put next to `index.html`)
+## Assets
 
-| File | Purpose |
-|---|---|
-| `photo.jpg` | Hero shatter background + profile portrait |
-| `CV.pdf` | Download buttons in the CV and Contact sections |
+The project covers use imagery from the linked stores. The Shopify mark is
+from Simple Icons. DM Sans, Instrument Serif and Three.js are served locally
+with licenses in `assets/`. To rebuild the vendored Three.js module after
+changing the exports in `vendor.js`, run:
 
-If a file is missing that section degrades gracefully — the site doesn't break.
-
-## Run locally
-
-Static site — any static server works:
-
-```bash
-python3 -m http.server 8000
+```sh
+npm install --no-save --package-lock=false three@0.180.0 esbuild@0.28.2
+npx esbuild vendor.js --bundle --minify --format=esm --outfile=assets/three.js
 ```
 
-Then open `http://localhost:8000`. Don't open the file via double-click; some browsers block local canvas/image access.
-
-## Deploy on Render
-
-1. Push this repo to GitHub.
-2. In [Render](https://render.com): **New → Static Site** and link the repo (Publish Directory: `.`).
-3. Or use the Blueprint in `render.yaml`: **New → Blueprint** and pick the repo.
-4. No build command needed — it's plain static files.
-
-## Project structure
-
-```
-index.html      — full page (HTML + CSS + JS in one file)
-render.yaml     — Render Blueprint (static, publish dir = .)
-```
-
-## Customize
-
-All content lives in `index.html`:
-- **Name**: `data-l1="Ahmed"` / `data-l2="Atef"` (intro + hero)
-- **Colors**: CSS variables in `:root` (accent is `--lime`, set to `#B23A4E`)
-- **Stores**: the Selected Work section (screenshots via `image.thum.io`)
-- **Contact**: WhatsApp + Email + CV links in the Contact section
-- **Skills**: stack tiles + the 20-label pill cloud (`LABELS` array in the JS)
+The earlier portfolio was based on a template by [Abdallah Mahmoud](https://abdallah278.github.io).
